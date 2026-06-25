@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>FINCALZ | Calculate Better. Plan Smarter.</title>
+    <meta name="description" content="Premium, ultra-fast financial calculators for modern investors. Calculate EMIs, SIP growth, Fixed Deposits, GST, Loans, and Tax Estimations instantaneously.">
+    <meta name="keywords" content="finance tools, emi calculator, sip calculator, fd calculator, gst calculator, loan calculator, income tax estimator, fincalz">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.fincalz.com/">
+    <meta property="og:title" content="FINCALZ | Premium Finance Calculators">
+    <meta property="og:description" content="Calculate Better. Plan Smarter. High-performance tactical fintech tools wrapped in a dark gaming-inspired brutalist interface.">
+    <meta property="og:image" content="image_3f1d7b.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.fincalz.com/">
+    <meta property="twitter:title" content="FINCALZ | Premium Finance Calculators">
+    <meta property="twitter:description" content="Calculate Better. Plan Smarter. High-performance tactical fintech tools wrapped in a dark gaming-inspired brutalist interface.">
+    <meta property="twitter:image" content="image_3f1d7b.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "FINCALZ",
+      "url": "https://www.fincalz.com",
+      "description": "Premium brutalist and futuristic financial estimation engine presenting high-performance calculation suites.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "All",
+      "browserRequirements": "Requires HTML5, CSS3, JavaScript"
+    }
+    </script>
+</head>
+<body>
+
+    <canvas id="livingBackground"></canvas>
+
+    <div class="speed-lines"></div>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo-group" aria-label="FINCALZ Home">
+                <span class="logo-txt">FIN<span class="accent-txt">CALZ</span></span>
+            </a>
+            <nav class="nav-links" aria-label="Main Navigation">
+                <a href="#categories" class="nav-item">CATEGORIES</a>
+                <a href="#tools" class="nav-item">ENGINE</a>
+                <a href="#about" class="nav-item">SYSTEM</a>
+                <a href="#contact" class="nav-item">TERMINAL</a>
+            </nav>
+            <div class="system-status">
+                <span class="pulse-dot"></span> SECURE NODE // ONLINE
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-badge">FINANCIAL INTELLIGENCE FRAMEWORK</div>
+                <h1 class="hero-title">CALCULATE BETTER.<br>PLAN <span class="glitch-txt" data-text="SMARTER.">SMARTER.</span></h1>
+                <p class="hero-tagline">Forge your fiscal horizon using zero-latency tactical calculation matrices. Designed for next-gen strategic assets.</p>
+                <div class="hero-actions">
+                    <a href="#tools" class="btn-primary"><span class="btn-inner">INITIALIZE ENGINE</span></a>
+                    <a href="#categories" class="btn-secondary"><span class="btn-inner">VIEW CATEGORIES</span></a>
+                </div>
+            </div>
+            <div class="hero-decorations">
+                <div class="geo-box-1"></div>
+                <div class="geo-box-2"></div>
+                <div class="crosshair"></div>
+            </div>
+        </section>
+
+        <section id="categories" class="categories-section section-padding">
+            <div class="section-header">
+                <h2 class="section-title">CALCULATOR METRICS</h2>
+                <p class="section-subtitle">// SECTOR CLASSIFICATION SYSTEMS</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" onclick="scrollToCalculator('emi')">
+                    <div class="cat-num">01</div>
+                    <h3 class="cat-title">DEBT ENGINE</h3>
+                    <p class="cat-desc">Assess liabilities, structures, and amortization maps for EMI & Loans.</p>
+                    <div class="cat-bar"></div>
+                </div>
+                <div class="category-card" onclick="scrollToCalculator('sip')">
+                    <div class="cat-num">02</div>
+                    <h3 class="cat-title">GROWTH MATRIX</h3>
+                    <p class="cat-desc">Model continuous future wealth velocity yields via compounding engines.</p>
+                    <div class="cat-bar"></div>
+                </div>
+                <div class="category-card" onclick="scrollToCalculator('gst')">
+                    <div class="cat-num">03</div>
+                    <h3 class="cat-title">FISCAL COMPLIANCE</h3>
+                    <p class="cat-desc">Instantaneous extraction and computations for modern corporate taxations.</p>
+                    <div class="cat-bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tools" class="tools-section section-padding">
+            <div class="section-header">
+                <h2 class="section-title">TACTICAL COMPUTATION SUITE</h2>
+                <p class="section-subtitle">// DIRECT RUNTIME HARDWARE MODULES</p>
+            </div>
+
+            <div class="tools-grid">
+                <div class="calc-panel" id="calc-emi">
+                    <div class="panel-header">
+                        <span class="panel-title">EMI CALCULATOR</span>
+                        <span class="panel-id">[ MOD_01 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>PRINCIPAL AMOUNT ($)</label>
+                            <input type="number" id="emi-principal" value="50000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>INTEREST RATE (% P.A.)</label>
+                            <input type="number" id="emi-rate" value="8.5" step="0.1" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>TENURE (MONTHS)</label>
+                            <input type="number" id="emi-tenure" value="24" min="1">
+                        </div>
+                        <button class="calc-btn" onclick="calculateEMI()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>MONTHLY EMI:</span><strong id="res-emi-monthly">$0.00</strong></div>
+                            <div class="res-row"><span>TOTAL INTEREST:</span><strong id="res-emi-interest">$0.00</strong></div>
+                            <div class="res-row-total"><span>TOTAL PAYABLE:</span><strong id="res-emi-total" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-panel" id="calc-sip">
+                    <div class="panel-header">
+                        <span class="panel-title">SIP CALCULATOR</span>
+                        <span class="panel-id">[ MOD_02 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>MONTHLY INVESTMENT ($)</label>
+                            <input type="number" id="sip-monthly" value="500" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>EXPECTED RETURN RATE (% P.A.)</label>
+                            <input type="number" id="sip-rate" value="12" step="0.1" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>TIME PERIOD (YEARS)</label>
+                            <input type="number" id="sip-years" value="10" min="1">
+                        </div>
+                        <button class="calc-btn" onclick="calculateSIP()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>INVESTED AMOUNT:</span><strong id="res-sip-invested">$0.00</strong></div>
+                            <div class="res-row"><span>ESTIMATED RETURNS:</span><strong id="res-sip-returns">$0.00</strong></div>
+                            <div class="res-row-total"><span>FUTURE VALUE:</span><strong id="res-sip-total" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-panel" id="calc-fd">
+                    <div class="panel-header">
+                        <span class="panel-title">FD CALCULATOR</span>
+                        <span class="panel-id">[ MOD_03 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>INVESTMENT AMOUNT ($)</label>
+                            <input type="number" id="fd-principal" value="10000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>RATE OF INTEREST (% P.A.)</label>
+                            <input type="number" id="fd-rate" value="6.5" step="0.1" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>TIME PERIOD (YEARS)</label>
+                            <input type="number" id="fd-years" value="5" min="1">
+                        </div>
+                        <button class="calc-btn" onclick="calculateFD()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>INVESTED PRINCIPAL:</span><strong id="res-fd-invested">$0.00</strong></div>
+                            <div class="res-row"><span>INTEREST EARNED:</span><strong id="res-fd-interest">$0.00</strong></div>
+                            <div class="res-row-total"><span>MATURITY VALUE:</span><strong id="res-fd-total" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-panel" id="calc-gst">
+                    <div class="panel-header">
+                        <span class="panel-title">GST CALCULATOR</span>
+                        <span class="panel-id">[ MOD_04 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>NET / GROSS AMOUNT ($)</label>
+                            <input type="number" id="gst-amount" value="1000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>GST RATE (%)</label>
+                            <input type="number" id="gst-rate" value="18" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>OPERATION TYPE</label>
+                            <select id="gst-type" class="custom-select">
+                                <option value="add">ADD GST (+)</option>
+                                <option value="remove">REMOVE GST (-)</option>
+                            </select>
+                        </div>
+                        <button class="calc-btn" onclick="calculateGST()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>BASE VALUE:</span><strong id="res-gst-base">$0.00</strong></div>
+                            <div class="res-row"><span>TAX BREAKDOWN:</span><strong id="res-gst-tax">$0.00</strong></div>
+                            <div class="res-row-total"><span>FINAL BILLING OUT:</span><strong id="res-gst-total" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-panel" id="calc-loan">
+                    <div class="panel-header">
+                        <span class="panel-title">LOAN MATRIX</span>
+                        <span class="panel-id">[ MOD_05 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>TOTAL LOAN TARGET ($)</label>
+                            <input type="number" id="loan-amount" value="250000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>INTEREST SCALE (%)</label>
+                            <input type="number" id="loan-rate" value="7.2" step="0.1" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>DURATION (YEARS)</label>
+                            <input type="number" id="loan-years" value="15" min="1">
+                        </div>
+                        <button class="calc-btn" onclick="calculateLoan()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>ANNUAL INSTALLMENT:</span><strong id="res-loan-annual">$0.00</strong></div>
+                            <div class="res-row"><span>LIFETIME COST:</span><strong id="res-loan-cost">$0.00</strong></div>
+                            <div class="res-row-total"><span>AGGREGATE PAYABLE:</span><strong id="res-loan-total" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-panel" id="calc-tax">
+                    <div class="panel-header">
+                        <span class="panel-title">INCOME TAX ESTIMATOR</span>
+                        <span class="panel-id">[ MOD_06 ]</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="input-group">
+                            <label>ANNUAL GROSS REVENUE ($)</label>
+                            <input type="number" id="tax-income" value="95000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>TOTAL WRITE-OFFS / DEDUCTIONS ($)</label>
+                            <input type="number" id="tax-deductions" value="12000" min="0">
+                        </div>
+                        <div class="input-group">
+                            <label>REGION TAX BRACKET MOCK (%)</label>
+                            <input type="number" id="tax-bracket" value="24" min="0" max="100">
+                        </div>
+                        <button class="calc-btn" onclick="calculateTax()">EXECUTE SYSTEM RUN</button>
+                        <div class="results-display">
+                            <div class="res-row"><span>TAXABLE PROFILE:</span><strong id="res-tax-taxable">$0.00</strong></div>
+                            <div class="res-row"><span>ESTIMATED LEVY:</span><strong id="res-tax-levy">$0.00</strong></div>
+                            <div class="res-row-total"><span>NET SURPLUS:</span><strong id="res-tax-net" class="accent-txt">$0.00</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="about-wrapper">
+                <div class="about-content">
+                    <span class="panel-id">// FINCALZ MANIFESTO</span>
+                    <h2 class="about-heading">BREAKING CONVENTIONS. DOCKING RAW POWER.</h2>
+                    <p>We build calculation arrays for individuals who demand precision without bloated delays. Abandon legacy spreadsheets and clunky banking applications. FINCALZ merges tactical high-performance interfaces with brutal geometric accuracy to provide real-time economic visibility.</p>
+                    <blockquote class="manifesto-quote">
+                        "The best way to project structural growth is to run hyper-focused, zero-error simulations instantly."
+                    </blockquote>
+                </div>
+                <div class="about-visual">
+                    <div class="hud-square">
+                        <div class="hud-corner top-left"></div>
+                        <div class="hud-corner top-right"></div>
+                        <div class="hud-corner bottom-left"></div>
+                        <div class="hud-corner bottom-right"></div>
+                        <div class="hud-center-txt">SYSTEM STABLE</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-padding">
+            <div class="section-header">
+                <h2 class="section-title">ESTABLISH COMMUNICATIONS</h2>
+                <p class="section-subtitle">// ACCESS OUTBOUND TERMINAL PORTALS</p>
+            </div>
+            <div class="contact-container">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Transmission Successful.');">
+                    <div class="input-group">
+                        <label>OPERATOR IDENTIFIER (NAME)</label>
+                        <input type="text" required placeholder="e.g. ALPHA_USER">
+                    </div>
+                    <div class="input-group">
+                        <label>SECURE RESPONSE COMPARTMENT (EMAIL)</label>
+                        <input type="email" required placeholder="operator@domain.com">
+                    </div>
+                    <div class="input-group">
+                        <label>TRANSMISSION SECURE SUBSTANCE (MESSAGE)</label>
+                        <textarea rows="4" required placeholder="Type operational requests here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width"><span class="btn-inner">DISPATCH DATA STREAM</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo-txt">FIN<span class="accent-txt">CALZ</span></span>
+                <p class="footer-tag">Calculate Better. Plan Smarter.</p>
+            </div>
+            <div class="footer-meta">
+                <span>LATENCY: 0.04ms</span>
+                <span>CORE: v4.2.6</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FINCALZ INC. ALL PROTOCOLS ENFORCED. POWERED BY STRATEGIC BRUTALISM.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
